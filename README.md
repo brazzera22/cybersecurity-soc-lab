@@ -19,6 +19,20 @@ Portofolio _hands-on_ di bidang **Blue Team / SOC Analyst (Defensive Security)**
 - [x] **Proyek 3:** Local Vulnerability Assessment & Hardening (`03-hardening-sops`)
 - [x] **Proyek 4:** Threat Intelligence CLI Tool (`04-threat-intel-script`)
 
+## Preview Output Terminal
+
+### 1. SSH Brute Force Log Analysis
+
+![SSH Log Analysis Output](images/01_log_analysis.png)
+
+### 2. Network Traffic Anomaly Detection
+
+![Network Traffic Analysis Output](images/02_network_analysis.png)
+
+### 3. Threat Intelligence IP Reputation Checker
+
+![Threat Intel IP Checker Output](images/04_threat_intel.png)
+
 ## Cara Menjalankan (Quick Start)
 
 ```bash
