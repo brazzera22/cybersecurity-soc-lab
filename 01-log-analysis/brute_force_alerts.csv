@@ -1,0 +1,4 @@
+source_ip,failed_attempts,alert_type,severity,recommended_action
+103.145.12.77,19,SSH Brute Force,HIGH,Block 103.145.12.77 via UFW/iptables
+45.134.26.91,15,SSH Brute Force,HIGH,Block 45.134.26.91 via UFW/iptables
+185.220.101.4,12,SSH Brute Force,MEDIUM,Block 185.220.101.4 via UFW/iptables

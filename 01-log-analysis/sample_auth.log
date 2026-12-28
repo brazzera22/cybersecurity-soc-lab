@@ -1,0 +1,62 @@
+Dec 28 10:48:00 soc-lab sshd[1014]: Accepted password for brazzera from 192.168.1.15 port 57927 ssh2
+Dec 28 08:21:10 soc-lab sshd[202]: Failed password for invalid user postgres from 103.145.12.77 port 51334 ssh2
+Dec 28 09:44:10 soc-lab sshd[2014]: Failed password for invalid user postgres from 45.134.26.91 port 53065 ssh2
+Dec 28 08:50:00 soc-lab sshd[200]: Failed password for invalid user test from 185.220.101.4 port 37763 ssh2
+Dec 28 08:21:15 soc-lab sshd[203]: Failed password for invalid user brazzera from 103.145.12.77 port 36309 ssh2
+Dec 28 08:50:40 soc-lab sshd[208]: Failed password for invalid user postgres from 185.220.101.4 port 44095 ssh2
+Dec 28 08:21:55 soc-lab sshd[2011]: Failed password for invalid user ubuntu from 103.145.12.77 port 59294 ssh2
+Dec 28 08:24:00 soc-lab sshd[102]: Accepted password for brazzera from 192.168.1.15 port 56543 ssh2
+Dec 28 08:21:35 soc-lab sshd[207]: Failed password for invalid user brazzera from 103.145.12.77 port 38439 ssh2
+Dec 28 08:50:20 soc-lab sshd[204]: Failed password for invalid user postgres from 185.220.101.4 port 43077 ssh2
+Dec 28 08:22:30 soc-lab sshd[2018]: Failed password for invalid user root from 103.145.12.77 port 50208 ssh2
+Dec 28 08:00:00 soc-lab sshd[100]: Accepted password for brazzera from 192.168.1.10 port 55669 ssh2
+Dec 28 09:43:15 soc-lab sshd[203]: Failed password for invalid user postgres from 45.134.26.91 port 56223 ssh2
+Dec 28 08:21:45 soc-lab sshd[209]: Failed password for invalid user brazzera from 103.145.12.77 port 57521 ssh2
+Dec 28 09:43:00 soc-lab sshd[200]: Failed password for invalid user brazzera from 45.134.26.91 port 57605 ssh2
+Dec 28 08:12:00 soc-lab sshd[101]: Accepted password for brazzera from 192.168.1.10 port 58509 ssh2
+Dec 28 08:50:30 soc-lab sshd[206]: Failed password for invalid user root from 185.220.101.4 port 39450 ssh2
+Dec 28 08:21:20 soc-lab sshd[204]: Failed password for invalid user brazzera from 103.145.12.77 port 36815 ssh2
+Dec 28 08:48:00 soc-lab sshd[104]: Accepted password for brazzera from 192.168.1.10 port 50370 ssh2
+Dec 28 08:50:15 soc-lab sshd[203]: Failed password for invalid user postgres from 185.220.101.4 port 35416 ssh2
+Dec 28 10:12:00 soc-lab sshd[1011]: Accepted password for brazzera from 192.168.1.15 port 40241 ssh2
+Dec 28 09:12:00 soc-lab sshd[106]: Accepted password for brazzera from 192.168.1.15 port 41720 ssh2
+Dec 28 09:43:35 soc-lab sshd[207]: Failed password for invalid user admin from 45.134.26.91 port 50327 ssh2
+Dec 28 08:21:05 soc-lab sshd[201]: Failed password for invalid user root from 103.145.12.77 port 43923 ssh2
+Dec 28 09:43:05 soc-lab sshd[201]: Failed password for invalid user postgres from 45.134.26.91 port 45129 ssh2
+Dec 28 08:21:40 soc-lab sshd[208]: Failed password for invalid user admin from 103.145.12.77 port 42611 ssh2
+Dec 28 08:50:05 soc-lab sshd[201]: Failed password for invalid user root from 185.220.101.4 port 42255 ssh2
+Dec 28 09:43:30 soc-lab sshd[206]: Failed password for invalid user brazzera from 45.134.26.91 port 51233 ssh2
+Dec 28 08:36:00 soc-lab sshd[103]: Accepted password for brazzera from 10.0.0.5 port 46350 ssh2
+Dec 28 08:50:10 soc-lab sshd[202]: Failed password for invalid user ubuntu from 185.220.101.4 port 35556 ssh2
+Dec 28 09:43:10 soc-lab sshd[202]: Failed password for invalid user test from 45.134.26.91 port 41463 ssh2
+Dec 28 08:21:30 soc-lab sshd[206]: Failed password for invalid user brazzera from 103.145.12.77 port 46862 ssh2
+Dec 28 08:22:10 soc-lab sshd[2014]: Failed password for invalid user postgres from 103.145.12.77 port 46436 ssh2
+Dec 28 09:43:25 soc-lab sshd[205]: Failed password for invalid user test from 45.134.26.91 port 59286 ssh2
+Dec 28 08:21:25 soc-lab sshd[205]: Failed password for invalid user postgres from 103.145.12.77 port 42607 ssh2
+Dec 28 09:43:40 soc-lab sshd[208]: Failed password for invalid user admin from 45.134.26.91 port 51131 ssh2
+Dec 28 08:21:00 soc-lab sshd[200]: Failed password for invalid user admin from 103.145.12.77 port 57122 ssh2
+Dec 28 08:50:50 soc-lab sshd[2010]: Failed password for invalid user postgres from 185.220.101.4 port 46381 ssh2
+Dec 28 09:43:55 soc-lab sshd[2011]: Failed password for invalid user test from 45.134.26.91 port 58805 ssh2
+Dec 28 08:22:25 soc-lab sshd[2017]: Failed password for invalid user root from 103.145.12.77 port 52355 ssh2
+Dec 28 10:30:00 soc-lab sshd[301]: Failed password for brazzera from 192.168.1.20 port 51234 ssh2
+Dec 28 09:43:45 soc-lab sshd[209]: Failed password for invalid user ubuntu from 45.134.26.91 port 62684 ssh2
+Dec 28 09:24:00 soc-lab sshd[107]: Accepted password for brazzera from 192.168.1.10 port 43862 ssh2
+Dec 28 09:00:00 soc-lab sshd[105]: Accepted password for brazzera from 192.168.1.15 port 45106 ssh2
+Dec 28 08:22:15 soc-lab sshd[2015]: Failed password for invalid user ubuntu from 103.145.12.77 port 52718 ssh2
+Dec 28 09:43:20 soc-lab sshd[204]: Failed password for invalid user admin from 45.134.26.91 port 38895 ssh2
+Dec 28 09:43:50 soc-lab sshd[2010]: Failed password for invalid user test from 45.134.26.91 port 36913 ssh2
+Dec 28 10:00:00 soc-lab sshd[1010]: Accepted password for brazzera from 192.168.1.10 port 57105 ssh2
+Dec 28 08:22:00 soc-lab sshd[2012]: Failed password for invalid user brazzera from 103.145.12.77 port 50821 ssh2
+Dec 28 08:50:45 soc-lab sshd[209]: Failed password for invalid user admin from 185.220.101.4 port 47292 ssh2
+Dec 28 10:36:00 soc-lab sshd[1013]: Accepted password for brazzera from 192.168.1.10 port 40512 ssh2
+Dec 28 10:24:00 soc-lab sshd[1012]: Accepted password for brazzera from 192.168.1.10 port 50591 ssh2
+Dec 28 08:21:50 soc-lab sshd[2010]: Failed password for invalid user root from 103.145.12.77 port 60757 ssh2
+Dec 28 09:44:00 soc-lab sshd[2012]: Failed password for invalid user admin from 45.134.26.91 port 62972 ssh2
+Dec 28 08:50:35 soc-lab sshd[207]: Failed password for invalid user test from 185.220.101.4 port 49245 ssh2
+Dec 28 09:36:00 soc-lab sshd[108]: Accepted password for brazzera from 192.168.1.10 port 58119 ssh2
+Dec 28 09:48:00 soc-lab sshd[109]: Accepted password for brazzera from 192.168.1.10 port 57660 ssh2
+Dec 28 08:22:05 soc-lab sshd[2013]: Failed password for invalid user test from 103.145.12.77 port 37423 ssh2
+Dec 28 08:50:25 soc-lab sshd[205]: Failed password for invalid user test from 185.220.101.4 port 36635 ssh2
+Dec 28 09:44:05 soc-lab sshd[2013]: Failed password for invalid user test from 45.134.26.91 port 43002 ssh2
+Dec 28 08:22:20 soc-lab sshd[2016]: Failed password for invalid user brazzera from 103.145.12.77 port 57953 ssh2
+Dec 28 08:50:55 soc-lab sshd[2011]: Failed password for invalid user test from 185.220.101.4 port 59421 ssh2

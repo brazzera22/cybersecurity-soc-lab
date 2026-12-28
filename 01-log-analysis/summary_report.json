@@ -1,0 +1,37 @@
+{
+  "total_log_lines": 62,
+  "accepted_logins": 15,
+  "total_failed_logins": 47,
+  "unique_failed_ips": 4,
+  "brute_force_alerts_count": 3,
+  "top_targeted_users": {
+    "postgres": 10,
+    "test": 10,
+    "brazzera": 10,
+    "admin": 7,
+    "root": 6
+  },
+  "alerts": [
+    {
+      "source_ip": "103.145.12.77",
+      "failed_attempts": 19,
+      "alert_type": "SSH Brute Force",
+      "severity": "HIGH",
+      "recommended_action": "Block 103.145.12.77 via UFW/iptables"
+    },
+    {
+      "source_ip": "45.134.26.91",
+      "failed_attempts": 15,
+      "alert_type": "SSH Brute Force",
+      "severity": "HIGH",
+      "recommended_action": "Block 45.134.26.91 via UFW/iptables"
+    },
+    {
+      "source_ip": "185.220.101.4",
+      "failed_attempts": 12,
+      "alert_type": "SSH Brute Force",
+      "severity": "MEDIUM",
+      "recommended_action": "Block 185.220.101.4 via UFW/iptables"
+    }
+  ]
+}
